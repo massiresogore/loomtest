@@ -6,7 +6,7 @@ const responseTime = new Trend('response_time');
 const errorRate = new Rate('error_rate');
 
 export const options = {
-  scenarios: {s
+  scenarios: {
     load_test: {
       executor: 'ramping-vus',
       startVUs: 0,
